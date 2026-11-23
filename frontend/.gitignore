@@ -1,0 +1,24 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+
+# React
+node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Large datasets
+dataset/raw/
+dataset/processed/
+dataset/external/
+
+# Model files
+*.pkl

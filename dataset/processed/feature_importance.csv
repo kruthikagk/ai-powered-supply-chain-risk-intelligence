@@ -1,0 +1,265 @@
+Feature,Importance
+num__Days for shipment (scheduled),0.3417381631852543
+cat__Shipping Mode_Standard Class,0.23267692300119355
+cat__Shipping Mode_First Class,0.2302375634315831
+cat__Shipping Mode_Second Class,0.07599289272742663
+cat__Shipping Mode_Same Day,0.025447542764858614
+num__Order Item Discount Rate,0.01632725191096192
+num__order_dayofweek,0.013622083565976061
+num__order_month,0.01164587548648523
+num__Order Item Quantity,0.005677700925976932
+num__Order Item Product Price,0.004363288772999869
+cat__Customer Segment_Consumer,0.003022478280750438
+cat__Customer Segment_Corporate,0.002862430001425458
+cat__Customer Segment_Home Office,0.00252961445229896
+cat__Order Country_Cuba,0.0009575535865949173
+cat__Department Name_Fan Shop,0.0007760792062626889
+cat__Department Name_Apparel,0.0007341790022873829
+cat__Category Name_Indoor/Outdoor Games,0.0007181252391489679
+cat__Category Name_Water Sports,0.0006847159165850386
+cat__Category Name_Men's Footwear,0.0006635071162706743
+cat__Category Name_Cleats,0.000660198158867421
+cat__Department Name_Golf,0.0006599772635434344
+cat__Category Name_Fishing,0.0006436752949662218
+cat__Category Name_Camping & Hiking,0.0006404966895273584
+cat__Category Name_Women's Apparel,0.0006397487784595026
+cat__Department Name_Footwear,0.0006320904449923046
+cat__Category Name_Cardio Equipment,0.0006222580410067075
+cat__Category Name_Shop By Sport,0.0006185819364608563
+cat__Department Name_Outdoors,0.0005700852772174916
+cat__Category Name_Electronics,0.0004984830308941639
+cat__Order Country_Alemania,0.0004885138102962217
+cat__Order Country_Francia,0.00040730227110862916
+cat__Order Country_Mozambique,0.00036230537405667945
+cat__Department Name_Fitness,0.00034309695482493703
+cat__Order Country_Australia,0.0003304921651881466
+cat__Order Country_República Democrática del Congo,0.00032831780138002273
+cat__Order Region_Central Africa,0.00031186055173177654
+cat__Category Name_Accessories,0.0003033911970675642
+cat__Order Country_Ecuador,0.0002982093946335835
+cat__Order Country_Italia,0.000287444612773054
+cat__Order Country_Estonia,0.00028557442188868114
+cat__Order Country_Irak,0.00028555545358738537
+cat__Category Name_Girls' Apparel,0.00027000173637254553
+cat__Order Country_Portugal,0.0002693193675973815
+cat__Category Name_Golf Balls,0.0002512564362325157
+cat__Category Name_Golf Gloves,0.0002509487334618521
+cat__Order Region_Oceania,0.00024961911666105595
+cat__Order Country_Canada,0.00023764213473023932
+cat__Order Country_Israel,0.0002327753291986532
+cat__Order Region_Western Europe,0.00022943188753089266
+cat__Order Country_Países Bajos,0.00022735422520525693
+cat__Category Name_Trade-In,0.00021871880148522852
+cat__Order Region_West of USA ,0.00021468979556076508
+cat__Order Country_Austria,0.00020381848735700445
+cat__Category Name_Hunting & Shooting,0.00020358953726038227
+cat__Order Country_Togo,0.00020089036838473863
+cat__Category Name_Baseball & Softball,0.0002002503704834659
+cat__Category Name_Books ,0.00019794382035473413
+cat__Order Country_Kazajistán,0.00018840661380802937
+cat__Order Country_Bélgica,0.00018485999842010167
+cat__Order Country_Malasia,0.00018456184529792
+cat__Category Name_Boxing & MMA,0.00018152167863694154
+cat__Order Country_Reino Unido,0.00017270331802809704
+cat__Category Name_Hockey,0.00016879499882656066
+cat__Order Region_Canada,0.00016761971502894093
+cat__Order Region_Caribbean,0.00016472055818607427
+cat__Order Region_US Center ,0.00016380492993587113
+cat__Category Name_Men's Golf Clubs,0.00016171163729953138
+cat__Order Country_República Dominicana,0.0001587418451843236
+cat__Order Country_Polonia,0.0001570063854385261
+cat__Order Country_Brasil,0.0001562097831457569
+cat__Order Region_Eastern Asia,0.00015535344996320022
+cat__Order Country_Hungría,0.00015441062326835553
+cat__Category Name_Golf Apparel,0.00015319528926427658
+cat__Order Country_Trinidad y Tobago,0.00015306168215016333
+cat__Order Country_Lituania,0.0001522020215007962
+cat__Order Country_China,0.000151855958099216
+cat__Order Country_Qatar,0.0001515488025080032
+cat__Order Country_Camerún,0.00015135285092698818
+cat__Order Region_Central Asia,0.00015051628148293733
+cat__Category Name_Golf Shoes,0.00014915540283284677
+cat__Category Name_Tennis & Racquet,0.000148722009661559
+cat__Order Country_Panamá,0.00014653039648539727
+cat__Order Country_El Salvador,0.00014512118532249667
+cat__Order Country_Marruecos,0.00014323815891577357
+cat__Market_Pacific Asia,0.00014159890141221077
+cat__Department Name_Discs Shop,0.0001392845967660768
+cat__Order Country_Colombia,0.00013855977011814846
+cat__Order Country_Indonesia,0.00013797563371526218
+cat__Department Name_Technology,0.00013458208051217996
+cat__Order Country_Argentina,0.00013307539476378494
+cat__Category Name_Kids' Golf Clubs,0.00013293986924926311
+cat__Order Country_Venezuela,0.0001324204158914521
+cat__Department Name_Book Shop,0.00013211043828597444
+cat__Order Country_Nicaragua,0.00013121670167368386
+cat__Order Region_East of USA,0.0001257961469842474
+cat__Order Region_South America,0.00012570176325253407
+cat__Order Country_Rusia,0.00012510001410807441
+cat__Category Name_Fitness Accessories,0.0001228489515909068
+cat__Category Name_Lacrosse,0.00012182834248178863
+cat__Order Country_España,0.00011972231839595115
+cat__Order Country_Egipto,0.00011966507422949309
+cat__Order Country_Irlanda,0.00011914423536850421
+cat__Order Country_India,0.00011550135863927369
+cat__Order Region_North Africa,0.00011327380984055964
+cat__Order Region_Northern Europe,0.00011251547939335573
+cat__Order Country_Kirguistán,0.00011228408933058514
+cat__Order Country_Chile,0.00011055134435397564
+cat__Order Country_Honduras,0.00010934033905322333
+cat__Order Region_South of  USA ,0.00010839057660078453
+cat__Order Region_Southern Africa,0.00010700689121552297
+cat__Order Region_Southern Europe,0.00010685531182241205
+cat__Category Name_Women's Golf Clubs,0.00010664218850693238
+cat__Order Country_Suecia,0.00010593150188566116
+cat__Order Country_Etiopía,0.00010437945042735791
+cat__Order Region_Central America,0.0001024016875960484
+cat__Order Country_Perú,0.00010117715508000812
+cat__Order Country_Gabón,0.00010088074717620705
+cat__Order Country_Suiza,9.983351919591668e-05
+cat__Order Country_Noruega,9.749672879359396e-05
+cat__Order Region_South Asia,9.587416957940635e-05
+cat__Order Country_Nigeria,9.467738041308055e-05
+cat__Market_LATAM,9.448831945259492e-05
+cat__Order Country_Rumania,9.424837868853876e-05
+cat__Order Region_West Africa,9.36091271937993e-05
+cat__Order Country_Guatemala,9.281034066584564e-05
+cat__Order Country_México,9.191711205129516e-05
+cat__Order Country_Turkmenistán,9.098710719984694e-05
+cat__Order Country_Dinamarca,9.068990553886056e-05
+cat__Order Country_Bangladés,9.031125194226109e-05
+cat__Category Name_Crafts,8.954021246614967e-05
+cat__Category Name_Cameras ,8.935168264212663e-05
+cat__Category Name_Children's Clothing,8.877444898922906e-05
+cat__Order Country_Kenia,8.838670767126919e-05
+cat__Order Country_Pakistán,8.835078057717162e-05
+cat__Order Country_Haití,8.799796157453768e-05
+cat__Order Region_Southeast Asia,8.792573239767618e-05
+cat__Order Country_Barbados,8.750263986189893e-05
+cat__Category Name_Soccer,8.740163013576228e-05
+cat__Order Country_Argelia,8.634855864718066e-05
+cat__Order Country_SudAfrica,8.582743843265452e-05
+cat__Order Country_Azerbaiyán,8.572024602568789e-05
+cat__Category Name_Baby ,8.538439263748685e-05
+cat__Category Name_DVDs,8.528441148130153e-05
+cat__Category Name_Consumer Electronics,8.44129428267302e-05
+cat__Order Country_Irán,8.408297578972249e-05
+cat__Order Country_Estados Unidos,8.269180741514193e-05
+cat__Order Country_Japón,8.251770720503882e-05
+cat__Order Country_Angola,8.236356581888979e-05
+cat__Order Country_Somalia,8.147406672859097e-05
+cat__Order Country_Turquía,8.091164922218523e-05
+cat__Order Country_Singapur,8.084314210757473e-05
+cat__Order Country_Filipinas,7.884499150963844e-05
+cat__Order Country_Zimbabue,7.714796020057817e-05
+cat__Order Country_Siria,7.686159979891168e-05
+cat__Order Country_Jamaica,7.632206712364606e-05
+cat__Order Country_Surinam,7.62492089777478e-05
+cat__Order Country_Tailandia,7.567797616199526e-05
+cat__Market_Europe,7.560567635380961e-05
+cat__Order Country_Corea del Sur,7.535940618483057e-05
+cat__Department Name_Pet Shop,7.473098383679003e-05
+cat__Order Region_West Asia,7.43746322970841e-05
+cat__Market_USCA,7.265537460960678e-05
+cat__Category Name_Computers,7.251469540201607e-05
+cat__Order Region_Eastern Europe,7.245187832422135e-05
+cat__Order Country_Ucrania,7.121318019376687e-05
+cat__Order Country_Hong Kong,6.95564864571579e-05
+cat__Order Country_Tanzania,6.941007760582751e-05
+cat__Category Name_Pet Supplies,6.894536372921223e-05
+cat__Order Country_Finlandia,6.876575353962875e-05
+cat__Category Name_Video Games,6.805303548152528e-05
+cat__Order Country_Martinica,6.788897986974544e-05
+cat__Order Country_Burkina Faso,6.748136360381526e-05
+cat__Category Name_Toys,6.460789299371077e-05
+cat__Order Country_Líbano,6.335404521308621e-05
+cat__Order Country_Zambia,6.315303288195617e-05
+cat__Order Country_Arabia Saudí,6.139883980244384e-05
+cat__Order Country_Myanmar (Birmania),6.111453826121984e-05
+cat__Order Country_Namibia,6.095936274620231e-05
+cat__Order Region_East Africa,6.07336428139569e-05
+cat__Order Country_Vietnam,5.9205719728816794e-05
+cat__Order Country_Paraguay,5.823313002472889e-05
+cat__Category Name_Strength Training,5.783932609594589e-05
+cat__Market_Africa,5.768744140945494e-05
+cat__Category Name_CDs ,5.6580326190528754e-05
+cat__Category Name_Women's Clothing,5.6334633025259144e-05
+cat__Order Country_Bolivia,5.171812356181925e-05
+cat__Order Country_Uruguay,5.137442103774731e-05
+cat__Order Country_Nueva Zelanda,5.002072910069623e-05
+cat__Category Name_Sporting Goods,4.5691818692944086e-05
+cat__Order Country_Costa de Marfil,4.512758861490875e-05
+cat__Category Name_Golf Bags & Carts,4.50952423862792e-05
+cat__Category Name_Garden,4.4660396856153425e-05
+cat__Category Name_Men's Clothing,4.388654428082896e-05
+cat__Order Country_Liberia,4.3569266717333924e-05
+cat__Order Country_Guinea,4.307770086904103e-05
+cat__Order Country_Libia,4.2351763255996195e-05
+cat__Order Country_Croacia,4.214675565330561e-05
+cat__Category Name_As Seen on  TV!,4.089274623560916e-05
+cat__Order Country_Uganda,3.958712340911796e-05
+cat__Order Country_Bielorrusia,3.950296150848006e-05
+cat__Order Country_Bulgaria,3.902159542067965e-05
+cat__Order Country_Mali,3.825874506645263e-05
+cat__Order Country_Laos,3.7455268942067136e-05
+cat__Order Country_Sudán,3.715541253312296e-05
+cat__Category Name_Music,3.6485176583301584e-05
+cat__Order Country_Taiwán,3.5202527417539803e-05
+cat__Category Name_Health and Beauty,3.3985213497773165e-05
+cat__Order Country_Camboya,3.224121885044915e-05
+cat__Order Country_Benín,3.17103438649559e-05
+cat__Order Country_Guadalupe,3.138879423917616e-05
+cat__Order Country_Sri Lanka,3.125715359920029e-05
+cat__Order Country_República del Congo,3.052151210592626e-05
+cat__Order Country_Mongolia,3.03671099790986e-05
+cat__Order Country_Ghana,3.0300852022323765e-05
+cat__Department Name_Health and Beauty ,3.0210110426059786e-05
+cat__Order Country_Nepal,2.9806180663832854e-05
+cat__Order Country_Afganistán,2.913184910212032e-05
+cat__Order Country_República Checa,2.7639492248356775e-05
+cat__Order Country_Baréin,2.728960673773428e-05
+cat__Order Country_Belice,2.718129100205281e-05
+cat__Order Country_Georgia,2.687731562057016e-05
+cat__Order Country_Ruanda,2.5768062276208924e-05
+cat__Order Country_Yibuti,2.5546872975061226e-05
+cat__Order Country_Chad,2.4846382010639338e-05
+cat__Category Name_Basketball,2.404833875853886e-05
+cat__Order Country_Uzbekistán,2.314019610021768e-05
+cat__Order Country_Madagascar,2.3047210641348942e-05
+cat__Order Country_Suazilandia,2.2117306296242213e-05
+cat__Order Country_Emiratos Árabes Unidos,2.0985801073439197e-05
+cat__Order Country_Luxemburgo,2.0923439623219328e-05
+cat__Order Country_Mauritania,2.0234335598206112e-05
+cat__Order Country_Albania,2.0054435035109487e-05
+cat__Order Country_Guinea-Bissau,1.97806728726087e-05
+cat__Order Country_Níger,1.9706718131297898e-05
+cat__Order Country_República Centroafricana,1.9652546686406143e-05
+cat__Order Country_Yemen,1.9630920131916132e-05
+cat__Order Country_Senegal,1.9478011068673107e-05
+cat__Order Country_Tayikistán,1.815888906792285e-05
+cat__Order Country_Grecia,1.5125622374520112e-05
+cat__Order Country_Bosnia y Herzegovina,1.4853177855828494e-05
+cat__Order Country_Jordania,1.4499400326507363e-05
+cat__Order Country_Lesoto,1.2747148741618669e-05
+cat__Order Country_Moldavia,1.2473143256413268e-05
+cat__Order Country_Sierra Leona,1.1618835925435076e-05
+cat__Order Country_Túnez,7.293494392294625e-06
+cat__Order Country_Botsuana,7.151229168233677e-06
+cat__Order Country_Sáhara Occidental,7.096673885173001e-06
+cat__Order Country_Montenegro,6.934763580132898e-06
+cat__Order Country_Costa Rica,6.049826432396955e-06
+cat__Order Country_Papúa Nueva Guinea,5.776718486991285e-06
+cat__Order Country_Armenia,5.502263644462055e-06
+cat__Order Country_Eslovenia,4.405465450711088e-06
+cat__Order Country_Chipre,3.5529490394921893e-06
+cat__Order Country_Guyana,2.562163276575906e-06
+cat__Order Country_Eslovaquia,2.277167870397079e-06
+cat__Order Country_Guayana Francesa,2.0256623147974796e-06
+cat__Order Country_Eritrea,1.759655344387016e-06
+cat__Order Country_Bután,1.675029800584309e-06
+cat__Order Country_Macedonia,1.2798034280004133e-06
+cat__Order Country_Omán,8.737688469568736e-07
+cat__Order Country_Kuwait,2.0125823771744683e-07
+cat__Order Country_Burundi,9.256073962745489e-08
+cat__Order Country_Sudán del Sur,3.817283029370246e-09
+cat__Order Country_Guinea Ecuatorial,0.0
