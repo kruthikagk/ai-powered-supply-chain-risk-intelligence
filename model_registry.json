@@ -1,0 +1,137 @@
+{
+  "_version": "1.0",
+  "_description": "Model Registry for the AI-Powered Supply Chain Risk Intelligence System. Person 1 updates model entries after training. Person 2's backend reads this file at startup.",
+  "_last_updated": "2026-11-27",
+
+  "models": {
+    "shipment_risk": {
+      "enabled": true,
+      "file": "ml/random_forest.pkl",
+      "algorithm": "RandomForestClassifier",
+      "pipeline_steps": ["preprocessor", "model"],
+      "target_variable": "Late_delivery_risk",
+      "target_description": "Binary classification: 1 = late delivery risk, 0 = on-time",
+      "threshold": 0.30,
+      "features": [
+        "Shipping Mode",
+        "Days for shipment (scheduled)",
+        "Order Country",
+        "Order Region",
+        "Market",
+        "Customer Segment",
+        "Department Name",
+        "Category Name",
+        "Order Item Quantity",
+        "Order Item Product Price",
+        "Order Item Discount Rate",
+        "order_month",
+        "order_dayofweek"
+      ],
+      "numeric_features": [
+        "Days for shipment (scheduled)",
+        "Order Item Quantity",
+        "Order Item Product Price",
+        "Order Item Discount Rate",
+        "order_month",
+        "order_dayofweek"
+      ],
+      "categorical_features": [
+        "Shipping Mode",
+        "Order Country",
+        "Order Region",
+        "Market",
+        "Customer Segment",
+        "Department Name",
+        "Category Name"
+      ],
+      "dataset": "dataset/processed/shipment_model_data.csv",
+      "metrics_file": "dataset/processed/model_comparison.csv",
+      "importance_file": "dataset/processed/feature_importance.csv",
+      "hyperparameters": {
+        "n_estimators": 150,
+        "max_depth": 15,
+        "random_state": 42,
+        "n_jobs": -1
+      },
+      "evaluation": {
+        "accuracy": 0.6918,
+        "precision": 0.8418,
+        "recall": 0.5719,
+        "f1": 0.6811,
+        "roc_auc": 0.7366
+      }
+    },
+
+    "supplier_risk": {
+      "enabled": false,
+      "file": "ml/supplier_risk.pkl",
+      "algorithm": null,
+      "pipeline_steps": ["preprocessor", "model"],
+      "target_variable": "supplier_disruption_risk",
+      "target_description": "Binary classification: 1 = supplier disruption risk, 0 = reliable",
+      "threshold": 0.30,
+      "features": [],
+      "numeric_features": [],
+      "categorical_features": [],
+      "dataset": null,
+      "metrics_file": null,
+      "importance_file": null,
+      "hyperparameters": null,
+      "evaluation": null
+    },
+
+    "inventory_risk": {
+      "enabled": false,
+      "file": "ml/inventory_risk.pkl",
+      "algorithm": null,
+      "pipeline_steps": ["preprocessor", "model"],
+      "target_variable": "inventory_risk",
+      "target_description": "Binary classification: 1 = inventory at risk, 0 = adequate",
+      "threshold": 0.30,
+      "features": [],
+      "numeric_features": [],
+      "categorical_features": [],
+      "dataset": null,
+      "metrics_file": null,
+      "importance_file": null,
+      "hyperparameters": null,
+      "evaluation": null
+    },
+
+    "weather_risk": {
+      "enabled": false,
+      "file": "ml/weather_risk.pkl",
+      "algorithm": null,
+      "pipeline_steps": ["preprocessor", "model"],
+      "target_variable": "weather_disruption_risk",
+      "target_description": "Binary classification: 1 = weather disruption risk, 0 = clear",
+      "threshold": 0.30,
+      "features": [],
+      "numeric_features": [],
+      "categorical_features": [],
+      "dataset": null,
+      "metrics_file": null,
+      "importance_file": null,
+      "hyperparameters": null,
+      "evaluation": null
+    },
+
+    "external_risk": {
+      "enabled": false,
+      "file": "ml/external_risk.pkl",
+      "algorithm": null,
+      "pipeline_steps": ["preprocessor", "model"],
+      "target_variable": "external_event_risk",
+      "target_description": "Binary classification: 1 = external event risk, 0 = stable",
+      "threshold": 0.30,
+      "features": [],
+      "numeric_features": [],
+      "categorical_features": [],
+      "dataset": null,
+      "metrics_file": null,
+      "importance_file": null,
+      "hyperparameters": null,
+      "evaluation": null
+    }
+  }
+}
